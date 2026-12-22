@@ -3,8 +3,8 @@
     "grindset-extension@grindset.app": {
       "updates": [
         {
-          "version": "1.12.0",
-          "update_link": "https://github.com/danarrigo/grindset-releases/releases/download/v1.12.0/grindset-1.12.0-firefox.xpi",
+          "version": "1.13.0",
+          "update_link": "https://github.com/danarrigo/grindset-releases/releases/download/v1.13.0/grindset-1.13.0-firefox.xpi",
           "applications": {
             "gecko": {
               "strict_min_version": "128.0"
